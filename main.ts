@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "The typo was 'pubic' instead of 'public'. I have opened 47 tabs and am now in a meeting with HR.";
+  "The typo was 'pubic' instead of 'public'. I opened 47 tabs to fix it, and HR opened one more: my personnel file.";
 
 function main(): void {
   try {
